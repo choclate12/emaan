@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Little Surprise for Emaan 💜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--w:#6e1f2f;--g:#c9a24b;--g2:#f1dc9b;--iv:#fbf3ea;--bl:#f6d9d6}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font:400 14px/1.6 Montserrat,sans-serif;color:var(--w);background:linear-gradient(180deg,var(--iv),var(--bl) 40%,var(--iv) 70%,var(--bl));overflow-x:hidden;min-height:100vh}
+body.lock{overflow:hidden;height:100svh}
+h1,h2,h3,.pf{font-family:'Playfair Display',serif;font-weight:500}
+.gold{background:linear-gradient(135deg,#a67c2a,#f1dc9b 45%,#b88a30);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative;padding:56px 18px;text-align:center}
+.h{font-size:28px;margin-bottom:6px}.sub{font-size:11px;letter-spacing:3px;text-transform:uppercase;opacity:.7;margin-bottom:22px}
+.rv{opacity:0;transform:translateY(14px);filter:blur(6px);transition:opacity 1s,transform 1s,filter 1s}
+.rv.in{opacity:1;transform:none;filter:none}
+.off *{animation-play-state:paused!important}
+/* loader + cover */
+#stage{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#fff4ee,#f3cfcc);overflow:hidden;perspective:1100px;transition:opacity .8s}
+#stage.gone{opacity:0;pointer-events:none}
+#stage img.r{position:absolute;will-change:transform}
+#loader{position:absolute;inset:0;display:grid;place-items:center;z-index:9;background:#fbeee8;transition:opacity .6s}
+#loader i{width:38px;height:38px;border:3px solid var(--g2);border-top-color:var(--w);border-radius:50%;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#scene{position:absolute;left:50%;top:46%;width:240px;height:330px;margin:-165px 0 0 -120px;transform-style:preserve-3d;transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
+#scene.zoom{transform:scale(4.2) translateZ(60px)}
+.pg,.cov{position:absolute;inset:0;border-radius:4px 14px 14px 4px}
+.pg{background:var(--iv);box-shadow:inset 0 0 30px #e6c9a8;display:grid;place-items:center}
+.cov{background:linear-gradient(135deg,#8a2a3d,#5a1626);border:3px solid var(--g);box-shadow:0 18px 40px #4a102066,inset 0 0 0 7px #6e1f2f,inset 0 0 0 9px var(--g);transform-origin:left;transition:transform 1.6s cubic-bezier(.5,0,.2,1);backface-visibility:hidden;display:grid;place-items:center;align-content:center;gap:10px;color:var(--g2)}
+#scene.open .cov{transform:rotateY(-172deg)}
+.med{width:92px;height:92px;border-radius:50%;border:2px solid var(--g);display:grid;place-items:center;font-size:44px;line-height:1;background:radial-gradient(#fff6d8,#e6c25f 70%,#b88a30);color:var(--w);box-shadow:0 0 0 5px #ffffff22,0 4px 14px #0004;font-family:serif}
+#tap{position:absolute;bottom:9%;width:100%;text-align:center;font:500 12px Montserrat;letter-spacing:3px;text-transform:uppercase;animation:pu 1.8s ease-in-out infinite}
+@keyframes pu{50%{opacity:.35}}
+/* fixed decor */
+.fx{position:fixed;z-index:3;pointer-events:none;will-change:transform}
+.mari{position:fixed;top:0;z-index:4;pointer-events:none;transform-origin:top center}
+.mari>img{display:block;transform-origin:top;animation:sw 4s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+/* page 1 */
+#p1{height:100svh;min-height:560px;padding:70px 16px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;overflow:hidden}
+.arch{position:absolute;left:50%;top:60px;bottom:50px;width:min(86%,340px);transform:translateX(-50%);border:2px solid var(--g);border-radius:999px 999px 14px 14px;overflow:hidden;box-shadow:0 0 0 5px #fbf3ea,0 0 0 6px var(--g)}
+.arch div{position:absolute;inset:-8%;background:url(photos/p1.jpg) center/cover;filter:blur(5px);opacity:.55;animation:zm 18s ease-in-out infinite alternate}
+@keyframes zm{to{transform:scale(1.18)}}
+#p1>*:not(.arch){position:relative;z-index:2}
+.tg{font:italic 500 22px 'Playfair Display';letter-spacing:2px}
+.nm{font-size:50px;min-height:62px;line-height:1.2}
+.nm span{display:inline-block;opacity:0;filter:blur(8px);transition:opacity .5s,filter .5s}.nm span.on{opacity:1;filter:none}
+.ar{font-size:26px;direction:rtl;min-height:40px}
+.ln{font-size:13px;max-width:240px}
+.dn{position:absolute!important;bottom:34px;width:14px;height:14px;border-right:2px solid var(--w);border-bottom:2px solid var(--w);transform:rotate(45deg);animation:dn 1.4s infinite}
+@keyframes dn{50%{transform:rotate(45deg) translate(6px,6px);opacity:.3}}
+/* scroll reveal */
+.rod{width:92%;max-width:340px;height:14px;margin:0 auto;border-radius:8px;background:linear-gradient(#f1dc9b,#a67c2a);position:relative;box-shadow:0 4px 10px #0003}
+.rod:before,.rod:after{content:"";position:absolute;top:-4px;width:20px;height:22px;border-radius:50%;background:var(--g)}.rod:before{left:-8px}.rod:after{right:-8px}
+#roll{width:86%;max-width:316px;margin:0 auto;overflow:hidden;max-height:34px;transition:max-height 1.6s cubic-bezier(.3,.7,.2,1);background:var(--iv);border:2px solid var(--g);border-radius:0 0 10px 10px;position:relative}
+#roll.o{max-height:430px}
+.sc{padding:22px 14px;background:radial-gradient(circle,#fffaf2,#f7e6d6);position:relative}
+.sc .big{font-size:44px;line-height:1.1}
+#tas{position:absolute;left:50%;margin-left:-14px;top:0;width:28px;touch-action:none;cursor:grab;z-index:5}
+#tas b{display:block;width:2px;height:34px;background:var(--g);margin:0 auto}
+#tas i{display:block;width:22px;height:46px;margin:0 auto;border-radius:11px 11px 4px 4px;background:repeating-linear-gradient(90deg,#b88a30,#f1dc9b 3px,#b88a30 6px);box-shadow:0 3px 6px #0004}
+#fing{position:absolute;left:50%;margin-left:6px;font-size:30px;animation:fg 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes fg{50%{transform:translateY(30px)}}
+.cd{margin:22px 0 14px;font:600 14px Montserrat;letter-spacing:1px}
+.btn{display:inline-block;padding:11px 22px;border-radius:30px;border:1.5px solid var(--g);background:linear-gradient(135deg,#7d2437,#5a1626);color:var(--g2);font:600 12px Montserrat;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;margin:5px}
+.btn.l{background:transparent;color:var(--w)}
+.pt{position:fixed;z-index:60;pointer-events:none;will-change:transform}
+/* 3D carousel */
+.car{position:relative;height:410px;perspective:900px;touch-action:pan-y;overflow:hidden}
+.car .c{position:absolute;left:50%;top:6px;width:250px;height:390px;margin-left:-125px;border-radius:20px;border:1.5px solid var(--g);background:var(--iv);box-shadow:0 12px 30px #6e1f2f33;overflow:hidden;transition:transform .55s cubic-bezier(.3,.7,.2,1),opacity .55s;will-change:transform}
+.c.bl{filter:blur(1.6px)}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:6px}.dots i{width:7px;height:7px;border-radius:50%;background:#6e1f2f33}.dots i.a{background:var(--w);transform:scale(1.3)}
+.fc{height:100%;padding:0 16px 14px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.fc .sn{width:calc(100% + 32px);height:150px;margin:0 -16px 0;display:grid;place-items:center;font-size:58px;position:relative}
+.fc .sn span{animation:fl 3s ease-in-out infinite;filter:drop-shadow(0 6px 6px #0003)}
+@keyframes fl{50%{transform:translateY(-8px) scale(1.08)}}
+.fc h3{font-size:19px;margin:12px 0 8px}
+.fc p{font-size:12px;line-height:1.8}
+.dc{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:11.5px;border-top:1px dashed var(--g);padding-top:9px;width:100%;justify-content:center}
+.sw{width:18px;height:18px;border-radius:50%;background:#7b4bb7;border:2px solid var(--g)}
+.ph{height:100%;background-size:cover;background-position:center;position:relative}
+.ph em{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 12px;background:linear-gradient(transparent,#4a1020cc);color:#fff;font:italic 500 16px 'Playfair Display'}
+/* reception / map / close */
+.rec{margin:0 auto;max-width:330px;padding:34px 20px;border-radius:22px;background:radial-gradient(circle at 50% 0,#8a2a3d,#4a1020);border:2px solid var(--g);box-shadow:0 0 0 5px var(--iv),0 0 0 6px var(--g),0 14px 34px #4a102055;color:var(--g2);position:relative;overflow:hidden}
+.spk{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff3c0;box-shadow:0 0 8px 3px #f1dc9b;animation:tw 2s infinite}
+@keyframes tw{50%{opacity:.1;transform:scale(.4)}}
+.rec img.bl{position:absolute;width:90px;bottom:-26px;transform:scale(0);animation:bm 2.5s .3s forwards}
+@keyframes bm{to{transform:scale(1) rotate(8deg)}}
+.map{display:block;margin:0 auto 14px;max-width:330px;border-radius:20px;overflow:hidden;border:1.5px solid var(--g);background:#f3e6d3;box-shadow:0 10px 26px #6e1f2f33}
+.route{stroke-dasharray:6 7;animation:da 1.4s linear infinite}@keyframes da{to{stroke-dashoffset:-26}}
+.pin{animation:pn 1.4s ease-in-out infinite}@keyframes pn{50%{transform:translateY(-6px)}}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--w);color:var(--g2);padding:9px 18px;border-radius:20px;font-size:12px;z-index:70;opacity:0;transition:opacity .4s}
+#song{position:fixed;right:12px;bottom:14px;z-index:20;padding:9px 14px;font-size:11px}
+</style></head><body class="lock">
+
+<div id="stage">
+ <div id="loader"><i></i></div>
+ <div id="scene" onclick="openBook()">
+  <div class="pg"><div class="med" style="width:60px;height:60px;font-size:30px">❤️</div></div>
+  <div class="cov"><div class="med">❤️</div><h2 class="pf gold" style="font-size:24px">Emaan</h2><small style="letter-spacing:3px;font-size:10px">A LITTLE SURPRISE</small></div>
+ </div>
+ <div id="tap" style="opacity:0">Tap the book to open</div>
+</div>
+
+<div id="mar"></div><div id="fx"></div>
+
+<section id="p1">
+ <div class="arch"><div></div></div>
+ <div class="med" style="width:70px;height:70px;font-size:34px">❤️</div>
+ <div class="tg gold">Together</div>
+ <h1 class="nm gold" id="nm" aria-label="Emaan"></h1>
+ <div class="ar pf" id="ar"></div>
+ <div class="pf" style="font-style:italic;font-size:18px;margin-top:6px">yes, i chose u every sec 💜</div>
+ <p class="ln">Come, be part of a little surprise made only for you ✨</p>
+ <i class="dn"></i>
+</section>
+
+<section id="sd">
+ <h2 class="h rv">Save the Date</h2><p class="sub rv">pull the tassel</p>
+ <div style="position:relative;max-width:340px;margin:0 auto">
+  <div class="rod"></div>
+  <div id="tas"><b></b><i></i></div><div id="fing">👆</div>
+  <div id="roll"><div class="sc">
+   <div class="med" style="width:56px;height:56px;font-size:28px;margin:0 auto 8px">❤️</div>
+   <p class="sub" style="margin:0">Tuesday</p>
+   <div class="big pf">8</div><h2 class="pf" style="font-size:26px">December 2026</h2>
+   <p style="margin-top:6px;font-size:12px">Pheras at 10:30 am · CUST University</p>
+  </div></div>
+ </div>
+ <div class="cd" id="cd">—</div>
+ <a class="btn" href="#" id="cal">Add to calendar</a>
+</section>
+
+<section id="fn">
+ <h2 class="h rv">Our Little Functions</h2><p class="sub rv">swipe →</p>
+ <div class="car" id="c1"></div><div class="dots" id="d1"></div>
+</section>
+
+<section id="st">
+ <h2 class="h rv">Our Story</h2><p class="sub rv">little moments of you</p>
+ <div class="car" id="c2"></div><div class="dots" id="d2"></div>
+</section>
+
+<section id="rc">
+ <div class="rec rv">
+  <div class="spk" style="left:12%;top:14%"></div><div class="spk" style="left:80%;top:22%;animation-delay:.7s"></div><div class="spk" style="left:60%;top:84%;animation-delay:1.3s"></div><div class="spk" style="left:20%;top:70%;animation-delay:.4s"></div>
+  <p class="sub" style="color:var(--g2)">the big moment</p>
+  <h2 class="pf gold" style="font-size:32px">Grand Reception</h2>
+  <p style="margin:12px 0;font-size:13px">A day full of love, laughter &amp; a princess in purple 👑</p>
+  <p class="pf" style="font-size:20px">8 December 2026 · 10:30 am</p>
+ </div>
+</section>
+
+<section id="lc">
+ <h2 class="h rv">Find Us Here</h2><p class="sub rv">tap the map</p>
+ <a class="map rv" href="https://maps.app.goo.gl/9TQqyq1YTZWS1FPD9" target="_blank" rel="noopener">
+  <svg viewBox="0 0 330 200" width="100%"><rect width="330" height="200" fill="#f3e6d3"/><g stroke="#fff" stroke-width="9" fill="none"><path d="M0 60H330M0 140H330M80 0V200M220 0V200"/></g><rect x="100" y="76" width="100" height="50" rx="8" fill="#cfe0c0" opacity=".8"/>
+  <path class="route" d="M30 170C80 150 90 100 150 100S230 70 270 40" stroke="#6e1f2f" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="30" cy="170" r="6" fill="#c9a24b"/>
+  <g class="pin"><path d="M270 12c-12 0-20 9-20 20 0 15 20 32 20 32s20-17 20-32c0-11-8-20-20-20z" fill="#6e1f2f" stroke="#c9a24b" stroke-width="2"/><circle cx="270" cy="32" r="7" fill="#f1dc9b"/></g></svg>
+  <div style="padding:10px;font-weight:600;font-size:13px">CUST University, Islamabad</div></a>
+ <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9TQqyq1YTZWS1FPD9">Get directions</a>
+ <a class="btn l" href="#" id="cp">Copy address</a>
+</section>
+
+<section id="end" style="padding-bottom:110px">
+ <div class="med rv" style="margin:0 auto 14px">❤️</div>
+ <h2 class="pf rv" style="font-size:30px;line-height:1.3">i can't wait to<br><span class="gold">celebrate you</span> 💜</h2>
+ <p class="rv" style="margin-top:12px">— with all my heart, always</p>
+</section>
+
+<a class="btn" id="song" href="https://youtu.be/D3qFriz_zyk?list=RDD3qFriz_zyk" target="_blank" rel="noopener">🎵 Our song</a>
+<div id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),T=new Date(2026,11,8,10,30);
+/* pre-render roses & marigolds once */
+function rose(s,a,b){const c=document.createElement('canvas');c.width=c.height=s;const x=c.getContext('2d'),m=s/2;
+ x.shadowColor='#0005';x.shadowBlur=s/22;
+ for(let k=0;k<5;k++){const R=s*.44*(1-k*.17),n=7-k;for(let i=0;i<n;i++){const t=i/n*6.28+k*.7;x.save();x.translate(m+Math.cos(t)*R*.42,m+Math.sin(t)*R*.42);x.rotate(t);
+  const g=x.createRadialGradient(0,0,2,0,0,R*.7);g.addColorStop(0,b);g.addColorStop(1,a);x.fillStyle=g;x.strokeStyle='#00000030';x.beginPath();x.ellipse(0,0,R*.62,R*.5,0,0,6.28);x.fill();x.stroke();x.restore()}}
+ x.shadowBlur=0;x.strokeStyle='#3a0a1888';x.lineWidth=2;x.beginPath();for(let t=0;t<12;t+=.1){const r=t*s*.012;x.lineTo(m+Math.cos(t)*r,m+Math.sin(t)*r)}x.stroke();return c.toDataURL()}
+function mari(h){const c=document.createElement('canvas');c.width=36;c.height=h;const x=c.getContext('2d');x.strokeStyle='#6e1f2f';x.beginPath();x.moveTo(18,0);x.lineTo(18,h);x.stroke();
+ for(let y=10;y<h-8;y+=17){const g=x.createRadialGradient(15,y-3,1,18,y,10);g.addColorStop(0,'#ffd35c');g.addColorStop(1,'#e8801a');x.fillStyle=g;x.beginPath();x.arc(18,y,10,0,6.28);x.fill()}return c.toDataURL()}
+const R1=rose(300,'#a8243d','#e55a73'),R2=rose(300,'#e8869a','#ffd0d8'),R3=rose(300,'#7b4bb7','#c9a7f0');
+const decor=[[R1,150,-40,-30,'left',.1],[R2,120,-34,'',  'right',.16],[R3,100,-30,90,'left',.22],[R1,130,-44,-30,'right',.07]];
+const fx=$('#fx');
+[[R1,150,'left:-45px;top:-40px',.08],[R2,120,'right:-40px;top:70px',.15],[R3,110,'left:-38px;bottom:90px',.2],[R1,140,'right:-50px;bottom:-40px',.06]].forEach(([u,w,p,k])=>{const i=new Image();i.src=u;i.className='fx';i.width=w;i.style.cssText=p;i.dataset.k=k;fx.appendChild(i)});
+const mr=$('#mar');[8,22,38,56,72,88].forEach((l,i)=>{const d=document.createElement('div');d.className='mari';d.style.left=l+'%';const im=new Image();im.src=mari(70+(i%3)*38);im.style.animationDelay=-i*.7+'s';d.appendChild(im);mr.appendChild(d)});
+/* book scene roses */
+const st=$('#stage');[[R2,200,'left:-40px;top:6%',.6],[R1,260,'right:-90px;top:34%',1],[R3,180,'left:-30px;bottom:-30px',1.2],[R1,150,'right:10px;top:-40px',.5]].forEach(([u,w,p])=>{const i=new Image();i.src=u;i.className='r';i.width=w;i.style.cssText=p;st.appendChild(i)});
+/* loader */
+const imgs=['p1','p2','p3','p4','p5','p6'].map(n=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src='photos/'+n+'.jpg'}));
+Promise.race([Promise.all([...imgs,document.fonts.ready]),new Promise(r=>setTimeout(r,7000))]).then(()=>{$('#loader').style.opacity=0;setTimeout(()=>$('#loader').remove(),600);$('#tap').style.opacity=1});
+/* open book */
+let opened=0;
+function openBook(){if(opened||!$('#loader')===false&&$('#loader'))return;opened=1;const s=$('#scene');s.classList.add('open');$('#tap').style.display='none';
+ setTimeout(()=>s.classList.add('zoom'),1300);petals(26);
+ setTimeout(()=>{st.classList.add('gone');document.body.classList.remove('lock');typeNames();setTimeout(()=>st.remove(),900)},3000)}
+/* petals/confetti (transform-only) */
+function petals(n,burst){for(let i=0;i<n;i++){const p=document.createElement('div');p.className='pt';const w=8+Math.random()*9;
+ p.style.cssText=`width:${w}px;height:${w*1.3}px;border-radius:60% 0 60% 0;background:${['#e55a73','#f6b6c0','#f1dc9b','#c9a7f0','#fff'][i%5]};left:${burst?50:Math.random()*100}%;top:${burst?burst:-20}px`;document.body.appendChild(p);
+ const dx=burst?(Math.random()-.5)*340:(Math.random()-.5)*120,dy=burst?(Math.random()-.7)*300:innerHeight+40;
+ p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${dx}px,${dy}px) rotate(${Math.random()*700}deg)`,opacity:burst?0:.9}],{duration:burst?1600:3500+Math.random()*2500,delay:burst?0:Math.random()*900,easing:'ease-out'}).onfinish=()=>p.remove()}}
+/* typing */
+function type(el,txt,d){[...txt].forEach((ch,i)=>{const s=document.createElement('span');s.textContent=ch;el.appendChild(s);setTimeout(()=>s.classList.add('on'),d+i*190)})}
+function typeNames(){type($('#nm'),'Emaan',400);const a=$('#ar');a.style.cssText='opacity:0;transition:opacity 1.5s 1.6s';a.textContent='أميرة قلبي 🎀💜';setTimeout(()=>a.style.opacity=1,50)}
+/* tassel */
+const tas=$('#tas'),roll=$('#roll');let sy=null,done=0;
+function unroll(){if(done)return;done=1;roll.classList.add('o');$('#fing').remove();tas.style.transition='transform .6s';tas.style.transform='translateY(8px)';
+ setTimeout(()=>{petals(40,tas.getBoundingClientRect().top+20)},900)}
+function place(){const r=$('.rod').getBoundingClientRect(),w=$('.rod').parentElement.getBoundingClientRect();tas.style.top='14px';$('#fing').style.top='60px'}place();
+tas.addEventListener('pointerdown',e=>{sy=e.clientY;tas.setPointerCapture(e.pointerId)});
+tas.addEventListener('pointermove',e=>{if(sy==null||done)return;const d=Math.max(0,Math.min(70,e.clientY-sy));tas.style.transform=`translateY(${d}px)`;if(d>45)unroll()});
+tas.addEventListener('pointerup',()=>{if(!done){unroll()}sy=null});
+/* countdown + calendar */
+setInterval(()=>{let d=T-Date.now();if(d<0)return $('#cd').textContent='Today is the day! 💜';const p=n=>String(n).padStart(2,'0');
+ $('#cd').textContent=`${Math.floor(d/864e5)}d · ${p(Math.floor(d/36e5)%24)}h · ${p(Math.floor(d/6e4)%60)}m · ${p(Math.floor(d/1e3)%60)}s`},1000);
+$('#cal').onclick=e=>{e.preventDefault();const f=D=>D.toISOString().replace(/[-:]|\.\d+/g,'');const ics=`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nSUMMARY:Emaan's Little Surprise 💜\nDTSTART:${f(T)}\nDTEND:${f(new Date(+T+36e5*3))}\nLOCATION:CUST University\nEND:VEVENT\nEND:VCALENDAR`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='emaan-surprise.ics';a.click()};
+function toast(t){const e=$('#toast');e.textContent=t;e.style.opacity=1;setTimeout(()=>e.style.opacity=0,1800)}
+$('#cp').onclick=e=>{e.preventDefault();const t='CUST University, Islamabad';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Address copied 💜')).catch(()=>toast(t))};
+/* 3D carousel */
+function carousel(id,did,items){const el=$(id),dt=$(did);let cur=0,N=items.length;
+ const cs=items.map(h=>{const c=document.createElement('div');c.className='c';c.innerHTML=h;el.appendChild(c);return c});
+ dt.innerHTML=items.map(()=>'<i></i>').join('');
+ function lay(){cs.forEach((c,i)=>{let d=((i-cur)%N+N)%N;if(d>N/2)d-=N;const a=Math.abs(d);c.style.transform=`translateX(${d*58}%) translateZ(${-a*130}px) rotateY(${-d*32}deg) scale(${1-a*.06})`;c.style.opacity=a>1?0:1;c.style.zIndex=9-a;c.classList.toggle('bl',a>0);c.style.pointerEvents=a?'none':''});[...dt.children].forEach((x,i)=>x.classList.toggle('a',i==cur))}
+ let x0=null;el.addEventListener('pointerdown',e=>x0=e.clientX);el.addEventListener('pointerup',e=>{if(x0==null)return;const d=e.clientX-x0;if(Math.abs(d)>35){cur=(cur+(d<0?1:-1)+N)%N;lay()}x0=null});lay()}
+const dress='<div class="dc"><span>Dress code: <b>Princess wali 👑</b></span><i class="sw"></i><span>Purple</span></div>';
+const F=[['🎀','Attention all the time','Your smallest word always gets my full attention.','linear-gradient(#f6c9d6,#e9a5c4)'],['🌙','Care 24 hours','Day or night, i am one call away from you.','linear-gradient(#c9b6ee,#8e6cc7)'],['💭','Thinking u day & night','Every sunrise and every star has your name.','linear-gradient(#fbe0b8,#f2a98b)'],['🎁','Special gifts','A few little things picked just for you.','linear-gradient(#f4c1c1,#d98a9c)'],['💜','Lots of love','More than words, more than every sec.','linear-gradient(#e8c7f2,#b685d6)']];
+carousel('#c1','#d1',F.map(f=>`<div class="fc"><div class="sn" style="background:${f[3]}"><span>${f[0]}</span></div><h3>${f[1]}</h3><p>${f[2]}</p><p style="margin-top:8px;font-size:11.5px"><b>Tue, 8 Dec 2026</b> · 10:30 am<br>CUST University</p>${dress}</div>`));
+const cap=['Purple suits you best','Quiet moments, loud heart','Rain, roses & you','Brown, bold & beautiful','Umbrella days ☔','Always a boss 💜'];
+carousel('#c2','#d2',cap.map((t,i)=>`<div class="ph" style="background-image:url(photos/p${i+1}.jpg)"><em>${t}</em></div>`));
+/* reveal + pause offscreen + parallax */
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('off',!e.isIntersecting);if(e.isIntersecting)e.target.querySelectorAll('.rv').forEach((r,i)=>setTimeout(()=>r.classList.add('in'),i*180))}),{threshold:.15});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+let ly=0,tk=0;addEventListener('scroll',()=>{if(tk)return;tk=1;requestAnimationFrame(()=>{const y=scrollY,v=Math.max(-12,Math.min(12,(y-ly)*.4));ly=y;
+ document.querySelectorAll('.fx').forEach(f=>f.style.transform=`translateY(${-y*f.dataset.k}px) rotate(${y*f.dataset.k*.3}deg)`);
+ document.querySelectorAll('.mari').forEach((m,i)=>m.style.transform=`rotate(${v*(i%2?1:-1)}deg)`);tk=0})},{passive:true});
+</script></body></html>
